@@ -1,0 +1,6 @@
+{
+  "name": "Flowsheets Austral - Signos Vitales",
+  "description": "Sistema clínico de registro dinámico de signos vitales estilo Flowsheets con gráficos evolutivos y validación de rangos.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
